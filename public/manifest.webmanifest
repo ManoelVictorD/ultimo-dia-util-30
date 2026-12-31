@@ -1,0 +1,39 @@
+{
+  "background_color": "#f4f1e6",
+  "description": "Confira a data segura da conta na virada: último dia útil bancário em 30/12/2026, sem atendimento em 31/12, folga sem juros só para consumo vencendo em 31/12 ou 01/01. Tudo local, sem pedir senha.",
+  "display": "standalone",
+  "icons": [
+    {
+      "purpose": "any",
+      "sizes": "192x192",
+      "src": "icons/icon-192.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "any",
+      "sizes": "512x512",
+      "src": "icons/icon-512.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "maskable",
+      "sizes": "512x512",
+      "src": "icons/maskable-512.png",
+      "type": "image/png"
+    }
+  ],
+  "lang": "pt-BR",
+  "name": "Último Dia Útil 30",
+  "orientation": "portrait",
+  "scope": "./",
+  "short_name": "Dia Útil 30",
+  "shortcuts": [
+    {
+      "name": "Conferir meu prazo",
+      "short_name": "Conferir prazo",
+      "url": "./#conferir"
+    }
+  ],
+  "start_url": "./",
+  "theme_color": "#123524"
+}

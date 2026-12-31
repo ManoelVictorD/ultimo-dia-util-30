@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Último Dia Útil 30: a data segura da conta na virada do ano</title>
+<meta name="description" content="30/12/2026 é o último dia útil bancário do ano e 31/12 não tem atendimento nem compensação. Conta de consumo vencendo em 31/12 ou 01/01 pode pagar no dia útil seguinte sem juros, mas tributo não segue a mesma folga. Confira a data segura da sua conta, com fonte e texto pronto. Grátis, offline, sem cadastro e sem pedir senha.">
+<meta name="theme-color" content="#123524">
+<!--
+  CSP via meta (GitHub Pages não permite header). Sem a diretiva de
+  framing: ela só vale por header e o navegador emite mensagem no
+  console (baseline A39). A proteção contra framing é o frame-buster
+  em JS (frame-buster.js), registrado no THREAT-MODEL.
+-->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+<link rel="apple-touch-icon" href="./icons/icon-192.png">
+<script src="./frame-buster.js"></script>
+<script src="./observabilidade-ui.js"></script>
+<link rel="preload" href="./src/fonts/liberation-sans-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./src/fonts/liberation-sans-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./src/styles.css">
+<link rel="stylesheet" href="elevacao-a11y.css">
+<meta property="og:title" content="Último Dia Útil 30">
+<meta property="og:description" content="Confira a data segura da conta na virada: último dia útil bancário em 30/12/2026, sem atendimento em 31/12, folga sem juros só para consumo vencendo em 31/12 ou 01/01, com fonte e data em cada regra.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Último Dia Útil 30", "url": "https://manoelvictord.github.io/ultimo-dia-util-30/", "description": "Confira a data segura da conta na virada do ano: último dia útil bancário em 30/12/2026, sem atendimento nem compensação em 31/12, conta de consumo vencendo em 31/12 ou 01/01 pode pagar no dia útil seguinte sem juros e tributo não segue a mesma folga. Grátis, offline, sem cadastro e sem pedir senha.", "inLanguage": "pt-BR", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}}</script>
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header class="mesa-topo">
+  <div class="mesa-grade">
+    <div class="folha-calendario" role="img" aria-label="Folha de calendário da virada: 30 de dezembro circulado como último dia útil bancário, 31 de dezembro riscado sem atendimento, 1 de janeiro e 4 de janeiro como dia útil seguinte">
+      <p class="folha-mes" aria-hidden="true">dezembro de 2026 · virada</p>
+      <p class="folha-nome" aria-hidden="true">Último<br>Dia Útil 30</p>
+      <ul class="dias-virada" aria-hidden="true">
+        <li class="dia dia-30"><strong>30</strong><span>último dia útil bancário</span></li>
+        <li class="dia dia-31"><strong>31</strong><span>sem atendimento nem compensação</span></li>
+        <li class="dia dia-04"><strong>04</strong><span>dia útil seguinte, em janeiro</span></li>
+      </ul>
+    </div>
+    <div class="mesa-texto">
+      <p class="mesa-kicker">Contas da virada · regras conferidas em 31/12/2026</p>
+      <h1>A conta vence na virada?<span>A data segura depende do tipo da conta.</span></h1>
+      <p class="mesa-sub">A Febraban informou em <strong>dezembro/2026</strong>: <strong>30/12/2026</strong> é o último dia útil bancário do ano, <strong>31/12</strong> não tem atendimento nem compensação, conta de <strong>consumo</strong> vencendo em 31/12 ou 01/01 pode pagar no dia útil seguinte <strong>sem juros</strong> e <strong>tributo não segue</strong> a mesma folga. Confira o seu caso aqui, com a regra citada e a data segura calculada.</p>
+      <nav class="mesa-nav" aria-label="Navegação principal">
+        <a href="#conferir">Conferir minha conta</a>
+        <a href="#salvos">Conferências salvas</a>
+        <a href="#fontes">Fontes e datas</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main id="conteudo" class="coluna-mesa">
+  <section id="conferir" class="mesa" aria-labelledby="titulo-conferir">
+    <h2 id="titulo-conferir" class="titulo-secao">Conte a conta, passo a passo</h2>
+    <form id="form-conferencia" novalidate>
+      <ol class="trilha-passos">
+      <li class="passo-form">
+        <fieldset class="campo-opcoes">
+          <legend><span class="passo-num">1</span> Que tipo de conta é?</legend>
+          <label class="opcao"><input type="radio" name="tipoConta" value="consumo"> Conta de consumo (água, luz, gás, telefone, internet)</label>
+          <label class="opcao"><input type="radio" name="tipoConta" value="tributo"> Tributo (imposto, taxa ou contribuição)</label>
+          <label class="opcao"><input type="radio" name="tipoConta" value="boleto"> Boleto comum (loja, escola, condomínio, serviço)</label>
+          <label class="opcao"><input type="radio" name="tipoConta" value="outro"> Outro compromisso</label>
+        </fieldset>
+        <button type="button" class="botao-ajuda" popovertarget="ajuda-tipo">Consumo ou tributo?</button>
+        <div id="ajuda-tipo" popover class="ajuda-popover">
+          <p><strong>Consumo</strong> é a conta de serviço contínuo: água, luz, gás, telefone e internet. É só para ela que a fonte declara a folga sem juros na virada.</p>
+          <p><strong>Tributo</strong> é imposto, taxa ou contribuição para o poder público. A fonte diz que ele não segue a mesma folga: antecipe.</p>
+          <p>Boleto comum e outros compromissos não têm folga declarada na fonte: confirme com o emissor.</p>
+        </div>
+      </li>
+
+      <li class="passo-form">
+        <div class="campo">
+          <label for="vencimento"><span class="passo-num">2</span> Qual é o vencimento impresso na conta?</label>
+          <input id="vencimento" name="vencimento" type="date" autocomplete="off">
+          <p class="ajuda">Use a data impressa na fatura, não a data em que você pretende pagar. A data segura é calculada a partir dela.</p>
+        </div>
+      </li>
+
+      <li class="passo-form">
+        <fieldset class="campo-opcoes">
+          <legend><span class="passo-num">3</span> Onde você pretende pagar?</legend>
+          <label class="opcao"><input type="radio" name="canal" value="aplicativo"> Aplicativo ou internet banking</label>
+          <label class="opcao"><input type="radio" name="canal" value="agencia"> Agência bancária</label>
+          <label class="opcao"><input type="radio" name="canal" value="caixa-eletronico"> Caixa eletrônico</label>
+          <label class="opcao"><input type="radio" name="canal" value="correspondente"> Correspondente ou lotérica</label>
+          <label class="opcao"><input type="radio" name="canal" value="nao-sei"> Ainda não sei onde vou pagar</label>
+        </fieldset>
+      </li>
+
+      <li class="passo-form">
+        <fieldset class="campo-opcoes">
+          <legend><span class="passo-num">4</span> Você tem o código de barras ou a linha digitável?</legend>
+          <label class="opcao"><input type="radio" name="codigo" value="sim"> Tenho o código de barras ou a linha digitável</label>
+          <label class="opcao"><input type="radio" name="codigo" value="nao"> Não tenho o código de barras</label>
+          <label class="opcao"><input type="radio" name="codigo" value="nao-sei"> Não sei onde está o código</label>
+        </fieldset>
+      </li>
+
+      <li class="passo-form">
+        <fieldset class="campo-opcoes">
+          <legend><span class="passo-num">5</span> A conta está em débito automático?</legend>
+          <label class="opcao"><input type="radio" name="debito" value="sim"> Está em débito automático</label>
+          <label class="opcao"><input type="radio" name="debito" value="nao"> Não está em débito automático</label>
+          <label class="opcao"><input type="radio" name="debito" value="nao-sei"> Não sei se está em débito automático</label>
+        </fieldset>
+      </li>
+
+      <li class="passo-form">
+        <fieldset class="campo-opcoes">
+          <legend><span class="passo-num">6</span> Marque o que já está pronto</legend>
+          <label class="opcao"><input type="checkbox" id="comprovante-guardado" name="comprovanteGuardado"> Fatura ou comprovante guardados em lugar seguro</label>
+          <label class="opcao"><input type="checkbox" id="lembrete-criado" name="lembreteCriado"> Lembrete criado para a data segura</label>
+        </fieldset>
+      </li>
+
+      <li class="passo-form">
+        <fieldset class="campo-opcoes">
+          <legend><span class="passo-num">7</span> Qual é a situação agora?</legend>
+          <label class="opcao"><input type="radio" name="situacao" value="ainda-nao"> Ainda não paguei</label>
+          <label class="opcao"><input type="radio" name="situacao" value="nao-conseguiu"> Tentei e não consegui pagar</label>
+          <label class="opcao"><input type="radio" name="situacao" value="cobrou-juros"> Cobraram juros ou multa</label>
+          <label class="opcao"><input type="radio" name="situacao" value="ja-pagou"> Já paguei e tenho o comprovante</label>
+        </fieldset>
+      </li>
+
+      <li class="passo-form">
+        <div class="campo-duplo">
+          <div class="campo">
+            <label for="conta"><span class="passo-num">8</span> Conta (opcional, para o texto pronto)</label>
+            <input id="conta" name="conta" type="text" maxlength="60" autocomplete="off" placeholder="ex.: conta de luz de dezembro">
+          </div>
+          <div class="campo">
+            <label for="emissor">Emissor (opcional)</label>
+            <input id="emissor" name="emissor" type="text" maxlength="60" autocomplete="off" placeholder="ex.: concessionária de energia">
+          </div>
+        </div>
+        <p class="ajuda">Conta e emissor só entram no texto pronto e ficam neste aparelho. Nada é enviado para servidor nenhum.</p>
+      </li>
+
+      <li class="passo-form">
+        <p class="ajuda"><span class="passo-num">9</span> Confira o resumo: tipo da conta, vencimento impresso e situação decidem a data segura. O resultado mostra a regra com fonte, a lista de conferência e o texto pronto.</p>
+      </li>
+      </ol>
+
+      <div class="saida-form">
+        <p id="erro-form" class="erro" role="alert" hidden></p>
+        <button type="submit" class="botao-mesa">Conferir a data segura</button>
+        <button type="button" id="botao-exemplo" class="botao-secundario">Ver um exemplo</button>
+      </div>
+    </form>
+    <div id="resultado" aria-live="polite" aria-busy="false"><div class="estado-vazio" data-estado="vazio"><p>Nenhuma conferência ainda. Conte o tipo da conta e o vencimento impresso, e o resultado aparece aqui: a data segura, a regra com fonte e o texto pronto para confirmar com o emissor.</p></div></div>
+  </section>
+
+  <section id="salvos" class="mesa" aria-labelledby="titulo-salvos">
+    <h2 id="titulo-salvos" class="titulo-secao">Conferências salvas neste aparelho</h2>
+    <p class="ajuda">Salvas só aqui, no seu navegador. Nada é enviado para servidor nenhum.</p>
+    <div id="lista-salvos"><p class="estado-vazio" data-estado="vazio">Nada salvo ainda. Faça uma conferência e toque em "Salvar esta conferência".</p></div>
+    <div class="acoes-salvos">
+      <button type="button" id="exportar" class="botao-secundario">Exportar salvos (.json)</button>
+      <label class="botao-secundario rotulo-arquivo" for="importar">Importar salvos</label>
+      <input type="file" id="importar" accept="application/json,.json" class="oculto">
+    </div>
+    <p id="erro-salvos" class="erro" role="alert" hidden></p>
+  </section>
+
+  <section id="fontes" class="mesa" aria-labelledby="titulo-fontes">
+    <h2 id="titulo-fontes" class="titulo-secao">De onde vem cada regra</h2>
+    <ul class="fontes">
+      <li><strong>Último dia útil bancário:</strong> Febraban, dezembro/2026: 30/12/2026 é o último dia útil bancário do ano.</li>
+      <li><strong>31/12 sem atendimento:</strong> Febraban, dezembro/2026: em 31/12/2026 não há atendimento nem compensação bancária.</li>
+      <li><strong>Consumo na virada:</strong> Febraban, dezembro/2026: conta de consumo vencendo em 31/12/2026 ou 01/01/2027 pode ser paga no dia útil seguinte sem juros. Depois de 01/01/2027, sexta-feira, o dia útil seguinte é 04/01/2027.</li>
+      <li><strong>Tributo sem a mesma folga:</strong> Febraban, dezembro/2026: tributo não segue a folga da conta de consumo. A data segura é antecipar para 30/12/2026.</li>
+      <li><strong>Boleto comum e outros:</strong> a fonte não declara a mesma folga para esses tipos. Quem confirma é o emissor, por escrito; sem confirmação, use a data conservadora.</li>
+      <li><strong>Se cobrarem juros:</strong> junte fatura, vencimento, comprovante e protocolo, conteste com o emissor e, sem solução, registre no Procon da sua cidade e em consumidor.gov.br.</li>
+    </ul>
+    <p class="aviso-educativo">Ferramenta educativa e gratuita, sem vínculo com banco, Febraban ou governo. Ela não paga conta, não coleta dados e nunca pede senha, CPF ou cartão. Quem confirma o caso é o emissor e o seu banco. Regras conferidas em 31/12/2026, com fonte Febraban de dezembro/2026.</p>
+  </section>
+</main>
+
+<footer class="rodape">
+  <p>Último Dia Útil 30: consumo tem folga declarada, tributo antecipa, boleto confirma com o emissor. Regra, data segura e texto pronto, tudo no seu aparelho.</p>
+</footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript><p class="erro">O Último Dia Útil 30 precisa de JavaScript para funcionar: toda a conferência é local, no seu aparelho. Resumo sem JavaScript: 30/12/2026 é o último dia útil bancário, 31/12 não tem atendimento nem compensação, consumo vencendo em 31/12 ou 01/01 pode pagar no dia útil seguinte sem juros e tributo não segue a mesma folga (Febraban, dezembro/2026).</p></noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
