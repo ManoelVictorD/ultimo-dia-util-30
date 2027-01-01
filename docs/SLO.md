@@ -18,3 +18,15 @@ PWA em JavaScript puro com núcleo de regras testável, interface acessível, co
 ## Verificação
 
 Testes automatizados, cobertura com piso medido, mutação dirigida quando o modelo a traz, fuzz de entradas, lint, typecheck, gate visual com console silencioso e acessibilidade, orçamento de performance e CI completo no GitHub. Detalhe executável em docs/MATRIZ-TESTES.md e vereditos em docs/ESPECIALISTAS.md.
+
+## Ensaio de recuperação de desastre (DiRT), decisão de 2027-01-01
+
+ESP-10 da A204. Produto local de página estática: 0 servidores
+próprios, 0 filas, cálculo no aparelho e conferência salva no
+navegador. Não existe serviço em produção para interromper em ensaio
+nem dependência viva cuja queda cause dano relevante; derrubar a
+hospedagem de terceiro não exercita desenho nosso. N/A por superfície
+inexistente. Gatilho: lembrete enviado por servidor, conta ou
+consulta ao emissor criam serviço, e o ensaio DiRT periódico com
+regras de engajamento e critério de parada nasce neste arquivo antes
+da estreia. Recuperação atual é rollback da página.

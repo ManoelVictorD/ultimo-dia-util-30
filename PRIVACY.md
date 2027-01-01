@@ -13,3 +13,13 @@
   nenhum compartilhamento com terceiros.
 - **Direitos:** apagar os dados locais do navegador encerra o
   tratamento local; dúvidas pelo canal do SECURITY.md.
+
+## Dano por tratamento de dado pessoal (LGPD, art. 42), fronteira de 2027-01-01
+
+Nome de conta e de emissor, quando a pessoa escreve, ficam no
+aparelho e só aparecem no texto que ela mesma copia. Nenhum
+controlador ou operador recebe a conferência, logo não há operação de
+tratamento para mapear responsabilidade, solidariedade ou regresso
+do art. 42: N/A por superfície inexistente. Se o texto passar a ser
+enviado ao emissor pela ferramenta, o mapa nasce antes do envio, com
+canal de atendimento a dano e prazo declarados.

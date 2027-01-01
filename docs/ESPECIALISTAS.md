@@ -59,3 +59,19 @@ Fonte e data: Febraban, dezembro/2026, conforme análise de mercado de 28/12/202
 | ESP-05 Back-end/API | N/A | Sem servidor, API ou banco: superfície inexistente. Problem Details, 202 Accepted, oasdiff, ETag com If-Match e JSON Merge Patch são práticas de API HTTP e não têm onde existir aqui; o aplicável local, validação na borda e contrato interno, está em ESP-02 e ESP-06 |
 | ESP-06 Dados/BI | PASSA | Contrato de dados executável por teste de frescor, camada semântica com definição única das métricas locais e modelo lógico dimensional com variação lenta tipo 2 nas regras e fato sem fato na cobertura canal por motivo por tipo, em docs/DICIONARIO-DE-DADOS.md; warehouse físico N/A sem coleta nem BI |
 | ESP-07 Mobile/PWA | PASSA | Selo Badging com contagem real de salvos e detecção, persistência pedida ao salvar com aviso se negada, sincronização periódica com permissão consultada e piso de 24 horas, shortcuts e screenshots ativos; share_target N/A pelo vetor de forja e fila Background Sync N/A sem escrita para servidor, em docs/MOBILE.md e src/lib/pwa.js com teste |
+
+## Passada ESP-08 a ESP-14 de 2027-01-01 (A204)
+
+Base 883102a4ec8d, passada de 2027-01-01. Produto conferido: PWA que devolve a data segura de pagar conta na virada do ano, separando consumo de tributo. N/A só onde a superfície não existe, com o motivo escrito.
+
+| Disciplina | Veredito | Evidência |
+| --- | --- | --- |
+| ESP-08 desktop | N/A | sem Electron nem webview; PWA de navegador |
+| ESP-09 IoT | N/A | busca por firmware, ESP32 e MQTT sem resultado no fonte |
+| ESP-10 cloud e SRE | N/A | cálculo local em página estática, decisão e gatilho em docs/SLO.md |
+| ESP-11 ofensiva | N/A | sem conta nem senha; nome opcional é só texto do lembrete local |
+| ESP-12 defensiva e AppSec | PASSA | docs/REVISAO-DESENHO-SEGURANCA.md, PW.2 sobre folga só no tipo e período da fonte |
+| ESP-13 privacidade e LGPD | N/A | nome de conta e emissor só no aparelho, fronteira em PRIVACY.md |
+| ESP-14 QA | PASSA | teste de ramificações dos quatro destinos da decisão da virada |
+
+Decisão exercitada no ESP-14: prazoAplicavel em src/lib/regras.js, que decide entre folga do consumo, antecipação do tributo, conferir emissor e vencimento normal. Cobertura de ramificações mede alcance do teste, nunca prova de correção nem de requisito presente; ramificação não exercitada desta decisão: nenhuma conhecida após a passada.
