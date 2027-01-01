@@ -1,7 +1,7 @@
 {
   "description": "Último Dia Útil 30: PWA local que calcula a data segura da conta na virada de 2026 para 2027. Último dia útil bancário em 30/12/2026, sem atendimento nem compensação em 31/12, consumo vencendo em 31/12 ou 01/01 pode pagar no dia útil seguinte sem juros e tributo não segue a mesma folga (Febraban, dezembro/2026). Offline, sem cadastro, sem pedir senha.",
   "devDependencies": {
-    "@stryker-mutator/core": "^10.1.1",
+    "@stryker-mutator/core": "^10.2.0",
     "@stryker-mutator/vitest-runner": "^10.1.1",
     "@vitest/coverage-v8": "^5.1.2",
     "axe-core": "^4.14.1",
