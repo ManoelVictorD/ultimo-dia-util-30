@@ -18,3 +18,27 @@ PWA em JavaScript puro com núcleo de regras testável, interface acessível, co
 ## Verificação
 
 Testes automatizados, cobertura com piso medido, mutação dirigida quando o modelo a traz, fuzz de entradas, lint, typecheck, gate visual com console silencioso e acessibilidade, orçamento de performance e CI completo no GitHub. Detalhe executável em docs/MATRIZ-TESTES.md e vereditos em docs/ESPECIALISTAS.md.
+
+## Subida, saúde e diagnóstico da virada
+Subida pelo workflow de Pages depois de `npm test` e do gate visual;
+uptime horário confere a vitrine e o security.txt. Saúde é a regra da
+virada com fonte Febraban e validade declarada: vencida a validade, o
+frescor reprova e ninguém usa data segura de ano velho. Diagnóstico de
+data divergente: confira tipo da conta primeiro, porque consumo
+vencendo em 31/12 ou 01/01 paga no dia útil seguinte sem juros e
+tributo não segue a mesma folga; depois o vencimento impresso e o
+texto pronto para confirmar com o emissor em `src/lib/regras.js`.
+
+## Rollback
+Versão com data errada no ar é incidente de calendário: reverta o
+commit na main, republique pelo Pages e confira consumo e tributo na
+virada antes de anunciar a correção. Conferência salva no aparelho não
+é apagada pelo rollback; se a versão ruim gravou conferência errada, a
+exportação anterior é a recuperação e o período afetado fica nomeado
+na issue. Drill de rollback do CI prova o caminho.
+
+## Escalação
+Divergência com o banco escala para a fonte Febraban citada e para o
+emissor da conta, nunca para chute de calendário. Segurança pelo
+relato privado; queda da vitrine pela issue de uptime, com o run
+nomeado e fechamento só depois da data segura conferida de novo.
